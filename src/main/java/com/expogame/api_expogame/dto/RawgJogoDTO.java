@@ -10,9 +10,13 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 public class RawgJogoDTO {
     
     @JsonProperty("id")
-    private Long rawgId;
+    private Integer rawgId;
+    @JsonProperty("slug")
+    private String slug;
     @JsonProperty("name")
     private String nome;
+    @JsonProperty("description")
+    private String descricao;
     @JsonProperty("released")
     private LocalDate dataLancamento;
     @JsonProperty("background_image")
@@ -20,20 +24,37 @@ public class RawgJogoDTO {
     @JsonProperty("genres")
     private List<GenresDTO> genres;
     @JsonProperty("platforms")
-    private List<PlataformsDTO> platforms;
+    private List<PlatformsDTO> platforms;
 
-    public Long getRawgId() {
+    public Integer getRawgId() {
         return rawgId;
     }
-    public void setRawgId(Long rawgId) {
+    public void setRawgId(Integer rawgId) {
         this.rawgId = rawgId;
     }
+
+    public String getSlug() {
+        return slug;
+    }
+    public void setSlug(String slug) {
+        this.slug = slug;
+    }
+
     public String getNome() {
         return nome;
     }
     public void setNome(String nome) {
         this.nome = nome;
     }
+
+    public void setDescricao(String descricao){
+        this.descricao = descricao;
+    }
+
+    public String getDescricao(){
+        return this.descricao;
+    }
+
     public LocalDate getDataLancamento() {
         return dataLancamento;
     }
@@ -52,10 +73,10 @@ public class RawgJogoDTO {
     public void setGenres(List<GenresDTO> genres) {
         this.genres = genres;
     }
-    public List<PlataformsDTO> getPlatforms() {
+    public List<PlatformsDTO> getPlatforms() {
         return platforms;
     }
-    public void setPlatforms(List<PlataformsDTO> platforms) {
+    public void setPlatforms(List<PlatformsDTO> platforms) {
         this.platforms = platforms;
     }
 

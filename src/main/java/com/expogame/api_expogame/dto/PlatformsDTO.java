@@ -6,10 +6,10 @@ import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
-public class PlataformsDTO {
+public class PlatformsDTO {
 
     @JsonProperty("platform")
-    private PlataformDTO plataform;
+    private PlatformDTO platform;
     @JsonProperty("released_at")
     private LocalDate releasedAt;
     @JsonProperty("requirements_en")
@@ -17,11 +17,11 @@ public class PlataformsDTO {
     @JsonProperty("requirements_ru")
     private String requirementsRu;
 
-    public PlataformDTO getPlataform() {
-        return plataform;
+    public PlatformDTO getPlatform() {
+        return platform;
     }
-    public void setPlataform(PlataformDTO plataform) {
-        this.plataform = plataform;
+    public void setPlatform(PlatformDTO platform) {
+        this.platform = platform;
     }
 
     public LocalDate getReleasedAt() {

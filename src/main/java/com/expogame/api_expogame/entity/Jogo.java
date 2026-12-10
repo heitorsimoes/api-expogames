@@ -23,7 +23,7 @@ public class Jogo{
 	@Column(name = "data_lancamento")
 	private LocalDate dataLancamento;
 	private String desenvolvedor;
-
+	private String slug;
 
 	public Jogo(){
 	}
@@ -78,5 +78,13 @@ public class Jogo{
 
 	public String getDesenvolvedor(){
 		return this.desenvolvedor;
+	}
+
+	public void setSlug(String slug){
+		this.slug = slug;
+	}
+
+	public String getSlug(){
+		return this.slug;
 	}
 }
